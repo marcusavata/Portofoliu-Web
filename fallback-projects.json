@@ -1,0 +1,74 @@
+[
+    {
+        "name": "OpenGL-Wireframe-Terrain-Renderer",
+        "description": "Sistem de randare a unui teren 3D în mod wireframe folosind bibliotecile GLUT/AUX și transformări geometrice.",
+        "language": "C++",
+        "stargazers_count": 4,
+        "forks_count": 1,
+        "fork": false,
+        "html_url": "https://github.com/marcusavata/opengl-terrain"
+    },
+    {
+        "name": "ThreadSafe-Task-Scheduler",
+        "description": "Manager de sarcini thread-safe implementat în Java utilizând Thread Pools și mecanisme de sincronizare.",
+        "language": "Java",
+        "stargazers_count": 5,
+        "forks_count": 2,
+        "fork": false,
+        "html_url": "https://github.com/marcusavata/java-scheduler"
+    },
+    {
+        "name": "Circuit-Analyzer-MOSFET-BJT",
+        "description": "Script Python pentru parsarea și analiza matematică a datelor din simulări LTspice pentru circuite cu tranzistori.",
+        "language": "Python",
+        "stargazers_count": 3,
+        "forks_count": 0,
+        "fork": false,
+        "html_url": "https://github.com/marcusavata/circuit-analyzer"
+    },
+    {
+        "name": "x86-Assembly-Matrix-Optimizer",
+        "description": "Înmulțirea matricilor de mari dimensiuni optimizată direct la nivel de regiştri în limbaj de asamblare x86.",
+        "language": "Assembly",
+        "stargazers_count": 2,
+        "forks_count": 1,
+        "fork": false,
+        "html_url": "https://github.com/marcusavata/asm-matrix"
+    },
+    {
+        "name": "Graph-Algorithms-Dijkstra-BFS",
+        "description": "Aplicație de vizualizare a parcurgerii grafurilor complexe și determinarea drumului critic folosind algoritmul lui Dijkstra.",
+        "language": "C++",
+        "stargazers_count": 6,
+        "forks_count": 3,
+        "fork": false,
+        "html_url": "https://github.com/marcusavata/graph-visualizer"
+    },
+    {
+        "name": "Chess-Game-Server-VCL",
+        "description": "Server TCP/IP pentru gestionarea meciurilor de șah în timp real, dezvoltat cu componente VCL în RAD Studio.",
+        "language": "C++",
+        "stargazers_count": 7,
+        "forks_count": 2,
+        "fork": false,
+        "html_url": "https://github.com/marcusavata/chess-server"
+    },
+    {
+        "name": "ATMega328-7Segment-IO-System",
+        "description": "Proiect pentru sisteme de intrări/ieșiri ce implementează comunicare sincronă/asincronă și controlul unui afișaj cu 7 segmente.",
+        "language": "C",
+        "stargazers_count": 4,
+        "forks_count": 1,
+        "fork": false,
+        "html_url": "https://github.com/marcusavata/atmega328-io"
+    },
+    {
+        "name": "Dynamic-Web-Portfolio",
+        "description": "Pagina web personală integrată asincron cu GitHub API pentru afișarea dinamică a repozitoarelor și management de fallback.",
+        "language": "JavaScript",
+        "stargazers_count": 2,
+        "forks_count": 0,
+        "fork": false,
+        "html_url": "https://github.com/marcusavata/web-portfolio"
+    }
+]
